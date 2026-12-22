@@ -1,0 +1,12 @@
+{
+  "machine_id": "C&C-25",
+  "machine_name": "Auto Crimping Machine C&C 25",
+  "server_url": "http://192.168.90.19:3000/api/man-machine-interlink/machine-status",
+  "documents_dir": "C:\\Users\\JAM\\Documents",
+  "process_name": "Alchemist.exe",
+  "require_process": true,
+  "idle_timeout_sec": 35.0,
+  "heartbeat_interval_sec": 2.0,
+  "poll_interval_sec": 0.5,
+  "request_timeout_sec": 3.0
+}
